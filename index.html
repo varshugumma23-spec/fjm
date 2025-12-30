@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+     <style>
+        h1{
+            background-color: rgb(118, 27, 171);
+             text-align: center;
+             color: pink;
+             padding: 100px; 
+             margin:50px;
+             border:40px;
+        }
+         a{
+            margin: 40px;  
+            color:white;
+            background-color:black;
+            text-align:center; 
+            padding: 100px; 
+             margin:50px;
+             border:40px;
+        }
+        nav{
+              background-color: cadetblue; 
+              padding: 25px;    
+               text-align:center; 
+                
+             }
+
+    </style>
+</head>
+<body>
+    <h1>welcome to home page</h1>
+    <nav>
+    <a href="{% url 'index' %}">index</a>
+    <a href="{% url 'about' %}">about</a>
+    <a href="{% url 'login' %}">login</a>
+     <a href="{% url 'register' %}">register</a>
+    <a href="{% url 'contact' %}">contact</a>
+    </nav>
+</body>
+</html>
